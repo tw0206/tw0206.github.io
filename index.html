@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>碎界守望：萬界之心 官方網站</title>
+<meta name="description" content="英雄防守 × 塔防，電腦、手機瀏覽器免下載直接玩。">
+<meta property="og:title" content="碎界守望：萬界之心 官方網站">
+<meta property="og:description" content="英雄防守 × 塔防，電腦、手機瀏覽器免下載直接玩。">
+<meta property="og:image" content="assets/key_h.webp">
+<meta name="theme-color" content="#0d0c0b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Noto+Serif+TC:wght@400;600;900&family=Noto+Serif+SC:wght@400;600;900&family=Noto+Serif+JP:wght@400;600;900&family=Noto+Serif+KR:wght@400;600;900&display=swap">
+<link rel="stylesheet" href="css/site.css?v=20261231134217">
+<script src="site_data.js?v=20261231134217"></script>
+</head>
+<body>
+<div id="loader">
+  <div class="runes" hidden aria-hidden="true"><div class="rg"><i></i><i></i></div></div>
+  <svg class="sigil" viewBox="0 0 120 120" aria-hidden="true">
+    <circle class="sg-r1" cx="60" cy="60" r="56"/>
+    <circle class="sg-r2" cx="60" cy="60" r="47"/>
+    <circle class="sg-r3" cx="60" cy="60" r="38"/>
+    <g class="sg-star"><path d="M60 24 L91.2 78 L28.8 78 Z"/><path d="M60 96 L28.8 42 L91.2 42 Z"/></g>
+    <circle class="sg-core" cx="60" cy="60" r="5"/>
+  </svg>
+  <div class="lg"><b data-t="name1"></b><small data-t="name2"></small></div>
+  <div class="bar"><i></i></div>
+  <div class="enter" hidden>
+    <button id="enterSound" class="gbtn big" type="button"><span data-t="enter"></span></button>
+    <button id="enterMute" class="txtbtn" type="button" data-t="enter_mute"></button>
+    <p class="hint" data-t="enter_hint"></p>
+  </div>
+</div>
+
+<header id="hdr">
+  <a class="mark" href="#s-top" data-t="name1"></a>
+  <div class="tools">
+    <button id="sndBtn" class="ibtn" type="button" aria-pressed="false"></button>
+    <div class="langw">
+      <button id="langBtn" class="ibtn" type="button" aria-haspopup="true" aria-expanded="false">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M2.5 12h19M12 2.5c3 3 3 16 0 19M12 2.5c-3 3-3 16 0 19" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+        <span>LANGUAGE</span>
+      </button>
+      <ul id="langMenu" hidden></ul>
+    </div>
+    <button id="navBtn" class="ibtn" type="button" aria-expanded="false"><span class="burger"><i></i><i></i><i></i></span></button>
+  </div>
+</header>
+<nav id="sidenav"></nav>
+
+<main id="main"></main>
+<footer id="foot"></footer>
+
+<script src="js/core.js?v=20261231134217"></script>
+<script src="js/sections.js?v=20261231134217"></script>
+<script src="js/heroes.js?v=20261231134217"></script>
+<script src="js/music.js?v=20261231134217"></script>
+<script>Site.boot();</script>
+</body>
+</html>
